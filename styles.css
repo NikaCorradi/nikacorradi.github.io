@@ -1,12 +1,8 @@
-/* Calm, single-column academic layout */
+/* Calm academic layout */
 
 body {
   font-size: 1.05rem;
   line-height: 1.65;
-}
-
-main.content {
-  max-width: 720px;
 }
 
 h1.title {
@@ -22,7 +18,6 @@ h2 {
   border-bottom: 1px solid #e5e5e5;
 }
 
-/* News and paper entries: a little air between items */
 main.content p {
   margin-bottom: 1.1rem;
 }
@@ -35,104 +30,91 @@ a:hover {
   text-decoration: underline;
 }
 
-/* Photography: 3-column grid of square crops, full image in lightbox */
-.photo-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 10px;
-  margin-top: 1.5rem;
-}
-
-.photo-grid p,
-.photo-grid figure,
-.photo-grid .quarto-figure {
-  margin: 0 !important;
-}
-
-.photo-grid img {
-  width: 100%;
-  aspect-ratio: 1 / 1;
-  object-fit: cover;
-  display: block;
-}
-
-.photo-grid figcaption {
-  display: none; /* captions show in the lightbox */
-}
-
-@media (max-width: 600px) {
-  .photo-grid {
-    grid-template-columns: repeat(2, 1fr);
-  }
-}
-
-.navbar {
-  font-size: 0.95rem;
-}
-
-/* Accent colour: petrol. To change, replace #1f5f6b in the three rules below. */
-a, a:visited,
-.navbar .nav-link.active, .navbar-nav .nav-link.active,
-.navbar-brand, h1.title {
-  color: #1f5f6b !important;
-}
-.btn-outline-dark { color: #1f5f6b; border-color: #1f5f6b; }
-.btn-outline-dark:hover { background: #1f5f6b; color: #fff !important; }
-
-/* ---------- Left-aligned layout (like agrawe.eu) ---------- */
-#quarto-content main.content {
-  max-width: 820px;
-  margin-left: max(2rem, calc((100vw - 1200px) / 2));
-  margin-right: auto;
-}
+/* ---------- Layout: page content aligned with the name in the navbar ---------- */
 .navbar .navbar-container,
 .navbar > .container-fluid {
   max-width: 1200px;
   margin: 0 auto;
 }
 
-/* ---------- Home: bio + photo side by side ---------- */
-.home-intro {
-  display: flex;
-  gap: 2.5rem;
-  align-items: flex-start;
-}
-.home-bio { flex: 1 1 auto; }
-.home-photo { flex: 0 0 200px; }
-.home-photo img {
-  width: 200px;
-  aspect-ratio: 4 / 5;
-  object-fit: cover;
-  border-radius: 4px;
-  background: #e9ecef;   /* shows as grey box until photo.jpg exists */
-}
-.home-photo p, .home-photo figure { margin: 0; }
-@media (max-width: 700px) {
-  .home-intro { flex-direction: column-reverse; }
+#quarto-content main.content {
+  grid-column: screen-start / screen-end;
+  max-width: none;
+  margin: 0;
+  padding-left: calc(max(17px, (100% - 1200px) / 2) + 12.75px);
+  padding-right: calc(max(17px, (100% - 1200px) / 2) + 12.75px);
+  padding-top: .5rem;
 }
 
-/* ---------- News: date column + text ---------- */
-.news {
+/* Text stays at a comfortable reading width; only the Home top section is wide */
+#quarto-content main.content > *:not(.home-top) { max-width: 820px; }
+
+/* ---------- Home: desk illustration + news ---------- */
+.home-top {
   display: grid;
-  grid-template-columns: 7.5rem 1fr;
-  column-gap: 1.2rem;
-  row-gap: 0.9rem;
+  grid-template-columns: minmax(0, 2fr) minmax(260px, 1fr);
+  gap: 1.25rem;
+  margin: 0 0 2rem 0;
 }
-.news p { display: contents; }
-.news-date {
-  color: #1f5f6b;
-  font-weight: 600;
-  font-size: 0.92rem;
-  padding-top: 0.12rem;
-  white-space: nowrap;
-}
-.news-text { display: block; }
-@media (max-width: 600px) {
-  .news { grid-template-columns: 1fr; row-gap: 0.2rem; }
-  .news-text { margin-bottom: 0.8rem; }
+.desk-hero svg { display: block; width: 100%; height: auto; }
+@media (max-width: 900px) {
+  .home-top { grid-template-columns: 1fr; }
 }
 
-/* Navbar: dark grey links, petrol only for the active page */
+.news-side {
+  border-left: 3px solid #9C4A2F;
+  padding: .2rem 0 0 1.1rem;
+  font-size: 1rem;
+  line-height: 1.55;
+}
+.news-side p { margin: 0 0 1.1rem; }
+.ns-head {
+  display: block;
+  margin-bottom: .4rem;
+  font-family: "Press Start 2P", monospace;
+  font-size: .85rem;
+  color: #1f5f6b;
+}
+.ns-date { color: #9C4A2F; font-weight: 600; font-size: .9rem; }
+
+/* ---------- Research: paper titles in brick ---------- */
+.paper-title { color: #9C4A2F; font-weight: 600; }
+
+/* ---------- Places: 3-column grid of square crops, full image in lightbox ---------- */
+.photo-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  margin-top: 1.5rem;
+}
+.photo-grid p,
+.photo-grid figure,
+.photo-grid .quarto-figure {
+  margin: 0 !important;
+}
+.photo-grid img {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  display: block;
+}
+.photo-grid figcaption {
+  display: none; /* captions show in the lightbox */
+}
+@media (max-width: 600px) {
+  .photo-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+/* ---------- Colours (light mode): petrol accent ---------- */
+a, a:visited,
+h1.title {
+  color: #1f5f6b !important;
+}
+.btn-outline-dark { color: #1f5f6b; border-color: #1f5f6b; }
+.btn-outline-dark:hover { background: #1f5f6b; color: #fff !important; }
+
+/* ---------- Navbar ---------- */
+.navbar { font-size: 0.95rem; }
 .navbar .nav-link, .navbar .nav-link:visited { color: #495057 !important; }
 .navbar .nav-link.active, .navbar .nav-link:hover { color: #1f5f6b !important; }
 .navbar-brand, .navbar-brand:visited { color: #212529 !important; }
@@ -149,16 +131,15 @@ a, a:visited,
 
 /* ---------- Dark mode ---------- */
 body.quarto-dark a, body.quarto-dark a:visited,
-body.quarto-dark h1.title,
-body.quarto-dark .news-date { color: #7cc4cf !important; }
+body.quarto-dark h1.title { color: #7cc4cf !important; }
 body.quarto-dark .navbar .nav-link,
 body.quarto-dark .navbar-brand { color: #dee2e6 !important; }
 body.quarto-dark .navbar .nav-link.active,
 body.quarto-dark .navbar .nav-link:hover { color: #7cc4cf !important; }
+body.quarto-dark .navbar { background-color: #1b1e21 !important; border-bottom: 1px solid #343a40; }
 body.quarto-dark h2 { border-bottom-color: #495057; }
 body.quarto-dark .navbar .nav-link[href$="photography.html"] { border-left-color: #495057; }
-body.quarto-dark .navbar { background-color: #1b1e21 !important; border-bottom: 1px solid #343a40; }
-
-/* Desk illustration on Home */
-.desk-hero { max-width: 820px; margin: 0 auto 2rem; }
-.desk-hero svg { display: block; width: 100%; height: auto; }
+body.quarto-dark .news-side { border-left-color: #E39A7F; }
+body.quarto-dark .ns-date,
+body.quarto-dark .paper-title { color: #E39A7F; }
+body.quarto-dark .ns-head { color: #7cc4cf; }
