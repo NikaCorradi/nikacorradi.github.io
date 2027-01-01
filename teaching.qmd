@@ -15,7 +15,7 @@ title: "Teaching"
 
 [Spring 2026, 2027]{.term}
 :::
-[· two sessions in the interdisciplinary CORE course]{.course-note}
+[Two sessions in the interdisciplinary CORE course]{.course-note}
 
 ## Teaching assistant / seminar tutor
 
@@ -50,6 +50,6 @@ title: "Teaching"
 
 [June 2026]{.term}
 :::
-[*Parental Assessment of School System Performance in the Context of Class Stratification* · Masaryk University, Brno]{.course-note}
+[*Parental Assessment of School System Performance in the Context of Class Stratification*]{.course-note}
 
 [\* Unless stated otherwise, all teaching took place at Masaryk University, Brno.]{.c-foot}
