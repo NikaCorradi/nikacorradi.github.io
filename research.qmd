@@ -4,29 +4,45 @@ title: "Research"
 
 ## Working papers
 
-[Paper 1]{#paper-1 .fw-bold}\
-*Under review*\
+:::: {.paper-grid}
+::: {.paper}
+[Paper 1]{#paper-1 .paper-title} [Under review]{.status}
+
 Unpartnered adult children are not one group. Children who became single through divorce or widowhood receive different support from their parents than children who never married.
 
 - **Data:** SHARE, parent–child dyads in 16 European countries
 - **Methods:** generalized estimating equations (population-averaged logistic models)
 
-<!-- When the preprint is out, add:  [Preprint](https://osf.io/preprints/socarxiv/TODO) -->
+<!-- When the preprint / code exist, add a links line like this (delete what does not exist yet):
+[[Preprint](https://osf.io/...) [Code](https://osf.io/...) [Slides](https://...)]{.paper-links}
+-->
+:::
 
-**Paper 2.1**\
-*In preparation*\
+::: {.paper}
+[Paper 2]{.paper-title} [In preparation]{.status .prep}
+
 Adult children of wealthier parents receive financial support more often. Does this gap open when a child loses a job, or is it already there before?
 
 - **Data:** SHARE, parent–child panel in 26 European countries
 - **Methods:** decomposition of the wealth gap into a baseline and a response component
+:::
 
-**Paper 2.2**\
-*In preparation*\
+::: {.paper}
+[Paper 3]{.paper-title} [In preparation]{.status .prep}
+
 Where does inequality in parental support arise: between families, or within them, in how parents divide support among siblings?
 
 - **Data:** SHARE, adult siblings within the same families
 - **Methods:** variance decomposition and sibling comparison (family fixed effects)
+:::
+::::
 
 ## Conference presentations
 
 **2026** · ECSR Annual Conference (Dublin), European Population Conference (Bologna), RC28 Summer Meeting (New York)
+
+## Academic service
+
+**Session co-organizer**, RC28, ISA World Congress of Sociology, Gwangju 2027 (with Carlos Costa Ribeiro)
+
+**Member**, Doctoral Studies Committee, Academic Senate of the Faculty of Social Studies, Masaryk University
