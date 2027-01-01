@@ -26,14 +26,14 @@ website:
         href: "https://www.linkedin.com/in/nikacorradi/"
         aria-label: LinkedIn
   page-footer:
-    left: "© 2026 Veronika S. Corradi-Eiger"
+    left: "© 2027 Veronika S. Corradi-Eiger"
     right: "Made with [Quarto](https://quarto.org)"
 
 format:
   html:
     theme:
-      dark: darkly
       light: litera
+      dark: darkly
     css:
       - assets/academicons/css/academicons.min.css
       - styles.css
