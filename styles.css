@@ -1,5 +1,8 @@
 /* Calm academic layout */
 
+/* One font everywhere: the Litera theme sets paragraphs to Georgia, so reset them to the site font */
+p, li, dd, dt, blockquote, figcaption, td, th { font-family: inherit; }
+
 body {
   font-size: 1.05rem;
   line-height: 1.65;
