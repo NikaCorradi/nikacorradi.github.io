@@ -1,6 +1,5 @@
 ---
 title: "Veronika S. Corradi-Eiger"
-pagetitle: "Veronika S. Corradi-Eiger"
 title-block-banner: false
 ---
 {{< include _desk.qmd >}}
