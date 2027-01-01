@@ -6,23 +6,37 @@ lightbox: true
 Buildings and cities I have photographed while travelling, often for conferences and research stays.
 
 <!--
-HOW TO ADD PHOTOS
-1. Put the files in the photos/ folder (JPG, long edge ~2000 px, so the page loads fast).
-2. Copy one line per photo below: file name + short caption (place, city, year).
-3. Clicking a photo opens it full screen (lightbox).
-Choose 9–15 of your best shots rather than everything; the grid has 3 columns.
+HOW TO ADD A PHOTO
+1. Export it from Photos as JPEG, max 1600 px (see instructions), give it a simple name, e.g. berlin-2026.jpg
+2. Upload it into the photos/ folder on GitHub
+3. Add one line below, inside the ::: block:
+   ![City, Year](photos/file-name.jpg){group="places" loading="lazy"}
+Order of lines = order on the page. Row layout is calculated automatically.
 -->
 
-::: {.photo-grid}
-![Building, City, Year](photos/photo-01.jpg){group="arch"}
-
-![Building, City, Year](photos/photo-02.jpg){group="arch"}
-
-![Building, City, Year](photos/photo-03.jpg){group="arch"}
-
-![Building, City, Year](photos/photo-04.jpg){group="arch"}
-
-![Building, City, Year](photos/photo-05.jpg){group="arch"}
-
-![Building, City, Year](photos/photo-06.jpg){group="arch"}
+::: {.photo-flow}
+![Berlin, 2026](photos/berlin-2026.jpg){group="places" loading="lazy"}
+![Bologna, 2026](photos/bologna-2026.jpg){group="places" loading="lazy"}
 :::
+
+```{=html}
+<script>
+(function () {
+  function layout(flow) {
+    Array.from(flow.querySelectorAll('img')).forEach(function (img) {
+      var item = img.closest('.quarto-figure') || img.closest('a') || img;
+      if (item.parentElement !== flow) flow.appendChild(item);
+      function size() {
+        var r = (img.naturalWidth && img.naturalHeight) ? img.naturalWidth / img.naturalHeight : 1;
+        item.style.flex = r + ' 1 ' + Math.round(r * 240) + 'px';
+      }
+      img.complete ? size() : img.addEventListener('load', size);
+    });
+    Array.from(flow.children).forEach(function (c) {
+      if (!c.querySelector('img') && c.tagName !== 'IMG') c.remove();
+    });
+  }
+  document.querySelectorAll('.photo-flow').forEach(layout);
+})();
+</script>
+```
