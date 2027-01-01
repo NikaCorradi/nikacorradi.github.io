@@ -52,7 +52,7 @@ a:hover {
 }
 
 /* Text stays at a comfortable reading width; only the Home top section is wide */
-#quarto-content main.content > *:not(.home-top):not(:has(.paper-grid)) { max-width: 820px; }
+#quarto-content main.content > *:not(.home-top):not(:has(.paper-grid)):not(.photo-flow) { max-width: 820px; }
 #quarto-content main.content section:has(.paper-grid) > :not(.paper-grid):not(h2) { max-width: 820px; }
 
 /* ---------- Home: desk illustration + news ---------- */
@@ -127,30 +127,20 @@ a:hover {
 .course-note { display: block; color: #6c757d; font-size: .92rem; margin-top: .15rem; }
 .c-foot { display: block; margin-top: 2.2rem; color: #6c757d; font-size: .88rem; }
 
-/* ---------- Places: 3-column grid of square crops, full image in lightbox ---------- */
-.photo-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 10px;
+/* ---------- Places: Flickr-style justified rows ---------- */
+.photo-flow {
+  display: flex; flex-wrap: wrap; gap: 6px;
   margin-top: 1.5rem;
 }
-.photo-grid p,
-.photo-grid figure,
-.photo-grid .quarto-figure {
-  margin: 0 !important;
+.photo-flow::after { content: ""; flex-grow: 999999; }
+.photo-flow > * { margin: 0 !important; overflow: hidden; }
+.photo-flow figure, .photo-flow p, .photo-flow .figure { margin: 0 !important; }
+.photo-flow img {
+  display: block; width: 100%; height: 100%;
+  object-fit: cover; transition: transform .3s ease;
 }
-.photo-grid img {
-  width: 100%;
-  aspect-ratio: 1 / 1;
-  object-fit: cover;
-  display: block;
-}
-.photo-grid figcaption {
-  display: none; /* captions show in the lightbox */
-}
-@media (max-width: 600px) {
-  .photo-grid { grid-template-columns: repeat(2, 1fr); }
-}
+.photo-flow > *:hover img { transform: scale(1.03); }
+.photo-flow figcaption { display: none; }
 
 /* ---------- Colours (light mode): petrol accent ---------- */
 a, a:visited,
