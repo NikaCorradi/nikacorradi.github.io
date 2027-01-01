@@ -80,7 +80,7 @@ Order of lines = order on the page. Row layout is calculated automatically.
       if (item.parentElement !== flow) flow.appendChild(item);
       function size() {
         var r = (img.naturalWidth && img.naturalHeight) ? img.naturalWidth / img.naturalHeight : 1;
-        item.style.flex = r + ' 1 ' + Math.round(r * 240) + 'px';
+        item.style.flex = r + ' 1 ' + Math.round(r * 340) + 'px';
       }
       img.complete ? size() : img.addEventListener('load', size);
     });
