@@ -120,10 +120,12 @@ a:hover {
 .status.prep { border-color: #adb5bd; color: #6c757d; }
 
 /* ---------- Teaching: course title left, term right ---------- */
-.course { display: flex; justify-content: space-between; gap: 1rem; align-items: baseline; margin-top: 1rem; }
+.course { display: flex; justify-content: space-between; gap: 1.5rem; align-items: baseline; margin-top: 1.1rem; }
 .course p { margin: 0 !important; }
-.term { color: #6c757d; font-size: .9rem; white-space: nowrap; }
-.course-note { display: block; color: #495057; margin-top: .2rem !important; }
+.course .paper-title { font-size: 1.05rem; font-weight: 500; font-style: normal; }
+.term { color: #6c757d; font-size: .92rem; font-style: normal; white-space: nowrap; }
+.course-note { display: block; color: #6c757d; font-size: .92rem; margin-top: .15rem; }
+.c-foot { display: block; margin-top: 2.2rem; color: #6c757d; font-size: .88rem; }
 
 /* ---------- Places: 3-column grid of square crops, full image in lightbox ---------- */
 .photo-grid {
@@ -194,5 +196,4 @@ body.quarto-dark .paper-grid .paper { border-color: #343a40; border-top-color: #
 body.quarto-dark .paper-grid .paper ul { color: #adb5bd; }
 body.quarto-dark .status { border-color: #E39A7F; color: #E39A7F; }
 body.quarto-dark .status.prep { border-color: #6c757d; color: #adb5bd; }
-body.quarto-dark .course-note { color: #adb5bd; }
-body.quarto-dark .term { color: #adb5bd; }
+body.quarto-dark .term, body.quarto-dark .course-note, body.quarto-dark .c-foot { color: #adb5bd; }
