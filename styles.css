@@ -187,3 +187,8 @@ body.quarto-dark .paper-grid .paper ul { color: #adb5bd; }
 body.quarto-dark .status { border-color: #E39A7F; color: #E39A7F; }
 body.quarto-dark .status.prep { border-color: #6c757d; color: #adb5bd; }
 body.quarto-dark .term, body.quarto-dark .course-note, body.quarto-dark .c-foot { color: #adb5bd; }
+
+/* Teaching: semesters aligned with the right edge of the menu (like Research) */
+#quarto-content main.content > *:has(.course),
+#quarto-content main.content section:has(.course),
+#quarto-content main.content section:has(.course) > * { max-width: none !important; }
