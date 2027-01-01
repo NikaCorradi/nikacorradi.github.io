@@ -22,6 +22,4 @@ title-block-style: none
 
 []{#about}
 
-I am a PhD candidate in Sociology at the [FSS/MUNI](https://soc.fss.muni.cz/en). My doctoral research is part of the [PRINS](https://www.prins-opjak.cz/en) project and connects Social Stratification, the Family, and State Context.
-
-I hold a BA in Sociology with Economics and an MA in Sociology (Economics module). During my undergraduate studies, I spent exchange stays at the University of Derby, the University of Edinburgh, and the University of Zürich.
+I am a PhD candidate in Sociology at the [FSS/MUNI](https://soc.fss.muni.cz/en). My doctoral research is part of the [PRINS](https://www.prins-opjak.cz/en) project and connects Social Stratification, the Family, and State Context. I hold a BA in Sociology with Economics and an MA in Sociology (Economics module). During my undergraduate studies, I spent exchange stays at the University of Derby, the University of Edinburgh, and the University of Zürich.
