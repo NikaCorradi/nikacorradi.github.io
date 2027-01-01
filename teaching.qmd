@@ -9,14 +9,13 @@ title: "Teaching"
 
 [Autumn 2026]{.term}
 :::
-[Masaryk University, Brno · SOCn5006]{.course-note}
 
 ::: {.course}
 [Inequalities in 21st Century Societies]{.paper-title}
 
 [Spring 2026, 2027]{.term}
 :::
-[Masaryk University, Brno · two sessions in the interdisciplinary CORE course]{.course-note}
+[· two sessions in the interdisciplinary CORE course]{.course-note}
 
 ## Teaching assistant / seminar tutor
 
@@ -25,28 +24,24 @@ title: "Teaching"
 
 [Spring 2027]{.term}
 :::
-[Masaryk University, Brno · SOCb2003 · seminar tutor]{.course-note}
 
 ::: {.course}
 [Introduction to Sociology]{.paper-title}
 
 [Autumn 2025, 2026]{.term}
 :::
-[Masaryk University, Brno]{.course-note}
 
 ::: {.course}
 [Methods of Sociological Research]{.paper-title}
 
 [Autumn 2025]{.term}
 :::
-[Masaryk University, Brno]{.course-note}
 
 ::: {.course}
 [Current Themes in Sociology]{.paper-title}
 
 [Autumn 2025]{.term}
 :::
-[Masaryk University, Brno · seminar tutor]{.course-note}
 
 ## Thesis supervision
 
@@ -56,3 +51,5 @@ title: "Teaching"
 [June 2026]{.term}
 :::
 [*Parental Assessment of School System Performance in the Context of Class Stratification* · Masaryk University, Brno]{.course-note}
+
+[\* Unless stated otherwise, all teaching took place at Masaryk University, Brno.]{.c-foot}
