@@ -126,8 +126,9 @@ h1.title {
   border-left: 1px solid #ced4da;
 }
 
-/* Profile icons */
-.navbar .ai, .navbar .bi { font-size: 1.15rem; }
+/* Profile icons: ORCID sized and lowered to line up with LinkedIn */
+.navbar .bi { font-size: 1.15rem; }
+.navbar .ai { font-size: 1.3rem; position: relative; top: 4px; }
 
 /* ---------- Dark mode ---------- */
 body.quarto-dark a, body.quarto-dark a:visited,
