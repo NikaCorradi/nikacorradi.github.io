@@ -207,7 +207,7 @@ a.folder {
   text-align: center; text-decoration: none; font-size: .92rem; line-height: 1.35;
 }
 a.folder::before {
-  content: ""; width: 96px; height: 78px;
+  content: ""; width: 72px; height: 58px;
   background: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 13' shape-rendering='crispEdges'><rect x='1' y='1' width='6' height='2' fill='%23174a54'/><rect x='1' y='2' width='14' height='10' fill='%23174a54'/><rect x='2' y='3' width='12' height='2' fill='%23f4efe6'/><rect x='1' y='5' width='14' height='7' fill='%232a7483'/><rect x='1' y='5' width='14' height='1' fill='%234f9aa6'/><rect x='1' y='12' width='14' height='1' fill='%230f353c'/></svg>") center / contain no-repeat;
   transition: transform .15s;
 }
