@@ -91,4 +91,20 @@ Order of lines = order on the page. Row layout is calculated automatically.
   document.querySelectorAll('.photo-flow').forEach(layout);
 })();
 </script>
+<script>
+document.addEventListener('contextmenu', function (e) {
+  if (e.target.closest('.photo-flow, .glightbox-container')) e.preventDefault();
+});
+document.addEventListener('dragstart', function (e) {
+  if (e.target.tagName === 'IMG') e.preventDefault();
+});
+</script>
+
+<style>
+.photo-flow img, .glightbox-container img {
+  -webkit-touch-callout: none;
+  -webkit-user-select: none;
+  user-select: none;
+}
+</style>
 ```
