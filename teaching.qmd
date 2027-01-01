@@ -4,22 +4,55 @@ title: "Teaching"
 
 ## Lecturer
 
-**Inequalities in 21st Century Societies**\
-Masaryk University, Brno · Spring 2026, Spring 2027\
-Two sessions in an interdisciplinary course (approx. 200 students)
+::: {.course}
+[Understanding Society Through Data: The Basics of Quantitative Thinking in R]{.paper-title}
+
+[Autumn 2026]{.term}
+:::
+[Masaryk University, Brno · SOCn5006]{.course-note}
+
+::: {.course}
+[Inequalities in 21st Century Societies]{.paper-title}
+
+[Spring 2026, 2027]{.term}
+:::
+[Masaryk University, Brno · two sessions in the interdisciplinary CORE course]{.course-note}
 
 ## Teaching assistant / seminar tutor
 
-**Introduction to Sociology**\
-Masaryk University, Brno · Autumn 2025, Autumn 2026
+::: {.course}
+[Seminar to Contemporary Sociological Theory]{.paper-title}
 
-**Methods of Sociological Research**\
-Masaryk University, Brno · Autumn 2025
+[Spring 2027]{.term}
+:::
+[Masaryk University, Brno · SOCb2003 · seminar tutor]{.course-note}
 
-**Current Themes in Sociology** (seminar tutor)\
-Masaryk University, Brno · Autumn 2025
+::: {.course}
+[Introduction to Sociology]{.paper-title}
+
+[Autumn 2025, 2026]{.term}
+:::
+[Masaryk University, Brno]{.course-note}
+
+::: {.course}
+[Methods of Sociological Research]{.paper-title}
+
+[Autumn 2025]{.term}
+:::
+[Masaryk University, Brno]{.course-note}
+
+::: {.course}
+[Current Themes in Sociology]{.paper-title}
+
+[Autumn 2025]{.term}
+:::
+[Masaryk University, Brno · seminar tutor]{.course-note}
 
 ## Thesis supervision
 
-**Second reader**, Bachelor's thesis *Parental Assessment of School System Performance in the Context of Class Stratification*\
-Masaryk University, Brno · defended June 2026
+::: {.course}
+[Second reader, Bachelor's thesis]{.paper-title}
+
+[June 2026]{.term}
+:::
+[*Parental Assessment of School System Performance in the Context of Class Stratification* · Masaryk University, Brno]{.course-note}
