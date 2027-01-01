@@ -3,12 +3,15 @@ title: "Veronika S. Corradi-Eiger"
 pagetitle: "Veronika S. Corradi-Eiger"
 title-block-banner: false
 ---
+{{< include _desk.qmd >}}
+
+[]{#about}
 
 I am a PhD candidate in Sociology at the [FSS/MUNI](https://soc.fss.muni.cz/en). My doctoral research is part of the [PRINS](https://www.prins-opjak.cz/en) project and connects Social Stratification, the Family, and State Context.
 
 I hold a BA in Sociology with Economics and an MA in Sociology (Economics module). During my undergraduate studies, I spent exchange stays at the University of Derby, the University of Edinburgh, and the University of Zürich.
 
-## News
+## News {#news}
 
 <!-- Newest at the top. One line of date, one line of text. -->
 
