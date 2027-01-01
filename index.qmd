@@ -2,8 +2,23 @@
 pagetitle: "Veronika S. Corradi-Eiger"
 title-block-style: none
 ---
+
 ::: {.home-top}
 {{< include _desk.qmd >}}
+
+::: {#news .news-side}
+[News]{.ns-head}
+
+[Oct 2026]{.ns-date}\
+**Session organizer, ISA 2027.** RC28 session in Gwangju with Carlos Costa Ribeiro.
+
+[Oct 2026]{.ns-date}\
+**Visiting PhD researcher, HU Berlin.** DYNAMICS group until January 2027.
+
+[Summer 2026]{.ns-date}\
+**[Paper 1](research.qmd#paper-1) presented** at ECSR Dublin, EPC Bologna and RC28 New York.
+:::
+:::
 
 []{#about}
 
