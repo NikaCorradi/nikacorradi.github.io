@@ -15,8 +15,60 @@ Order of lines = order on the page. Row layout is calculated automatically.
 -->
 
 ::: {.photo-flow}
-![Berlin, 2026](photos/berlin-2026.jpg){group="places" loading="lazy"}
-![Bologna, 2026](photos/bologna-2026.jpg){group="places" loading="lazy"}
+![](photos/web_1.jpeg){group="places" loading="lazy"}
+![](photos/web_2.jpeg){group="places" loading="lazy"}
+![](photos/web_3.jpeg){group="places" loading="lazy"}
+![](photos/web_4.jpeg){group="places" loading="lazy"}
+![](photos/web_5.jpeg){group="places" loading="lazy"}
+![](photos/web_6.jpeg){group="places" loading="lazy"}
+![](photos/web_7.jpeg){group="places" loading="lazy"}
+![](photos/web_8.jpeg){group="places" loading="lazy"}
+![](photos/web_9.jpeg){group="places" loading="lazy"}
+![](photos/web_10.jpeg){group="places" loading="lazy"}
+![](photos/web_11.jpeg){group="places" loading="lazy"}
+![](photos/web_12.jpeg){group="places" loading="lazy"}
+![](photos/web_13.jpeg){group="places" loading="lazy"}
+![](photos/web_14.jpeg){group="places" loading="lazy"}
+![](photos/web_15.jpeg){group="places" loading="lazy"}
+![](photos/web_16.jpeg){group="places" loading="lazy"}
+![](photos/web_17.jpeg){group="places" loading="lazy"}
+![](photos/web_18.jpeg){group="places" loading="lazy"}
+![](photos/web_19.jpeg){group="places" loading="lazy"}
+![](photos/web_20.jpeg){group="places" loading="lazy"}
+![](photos/web_21.jpeg){group="places" loading="lazy"}
+![](photos/web_22.jpeg){group="places" loading="lazy"}
+![](photos/web_23.jpeg){group="places" loading="lazy"}
+![](photos/web_24.jpeg){group="places" loading="lazy"}
+![](photos/web_25.jpeg){group="places" loading="lazy"}
+![](photos/web_26.jpeg){group="places" loading="lazy"}
+![](photos/web_27.jpeg){group="places" loading="lazy"}
+![](photos/web_28.jpeg){group="places" loading="lazy"}
+![](photos/web_29.jpeg){group="places" loading="lazy"}
+![](photos/web_30.jpeg){group="places" loading="lazy"}
+![](photos/web_31.jpeg){group="places" loading="lazy"}
+![](photos/web_32.jpeg){group="places" loading="lazy"}
+![](photos/web_33.jpeg){group="places" loading="lazy"}
+![](photos/web_34.jpeg){group="places" loading="lazy"}
+![](photos/web_35.jpeg){group="places" loading="lazy"}
+![](photos/web_36.jpeg){group="places" loading="lazy"}
+![](photos/web_37.jpeg){group="places" loading="lazy"}
+![](photos/web_38.jpeg){group="places" loading="lazy"}
+![](photos/web_39.jpeg){group="places" loading="lazy"}
+![](photos/web_40.jpeg){group="places" loading="lazy"}
+![](photos/web_41.jpeg){group="places" loading="lazy"}
+![](photos/web_42.jpeg){group="places" loading="lazy"}
+![](photos/web_43.jpeg){group="places" loading="lazy"}
+![](photos/web_44.jpeg){group="places" loading="lazy"}
+![](photos/web_45.jpeg){group="places" loading="lazy"}
+![](photos/web_46.jpeg){group="places" loading="lazy"}
+![](photos/web_47.jpeg){group="places" loading="lazy"}
+![](photos/web_48.jpeg){group="places" loading="lazy"}
+![](photos/web_49.jpeg){group="places" loading="lazy"}
+![](photos/web_50.jpeg){group="places" loading="lazy"}
+![](photos/web_51.jpeg){group="places" loading="lazy"}
+![](photos/web_52.jpeg){group="places" loading="lazy"}
+![](photos/web_53.jpeg){group="places" loading="lazy"}
+![](photos/web_54.jpeg){group="places" loading="lazy"}
 :::
 
 ```{=html}
