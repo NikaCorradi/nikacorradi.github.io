@@ -208,3 +208,11 @@ a.folder:hover::before { transform: translateY(-3px); }
 #quarto-content a.folder:hover { color: #9C4A2F; }
 .folder-year { display: block; font-family: "Press Start 2P", monospace; font-size: .6rem; color: #9C4A2F; margin-top: .35rem; }
 body.quarto-dark #quarto-content a.folder:hover, body.quarto-dark .folder-year { color: #E39A7F; }
+
+/* Footer: smaller gap above, aligned with the content */
+#quarto-content { grid-template-rows: [content-top] auto [content-bottom] 0 [page-bottom] !important; }
+.nav-footer {
+  margin-top: 1rem;
+  padding-left: calc(max(17px, (100% - 1200px) / 2) + 12.75px) !important;
+  padding-right: calc(max(17px, (100% - 1200px) / 2) + 12.75px) !important;
+}
