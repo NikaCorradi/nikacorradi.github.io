@@ -36,7 +36,21 @@ Where does inequality in parental support arise: between families, or within the
 - **Methods:** variance decomposition and sibling comparison (family fixed effects)
 :::
 ::::
+## Projects
 
+Research leaflets for the [Generations and Gender Programme](https://ggp-cz.fss.muni.cz/zajimave-vysledky): data analysis and writing (in Czech).
+
+::: {.folder-grid}
+[Singles: Czechia, Norway and Estonia compared [2026]{.folder-year}](https://ggp-cz.fss.muni.cz/zajimave-vysledky#singles1_CZ_NOR_EST){.folder}
+
+[Leaflet 2 title [2026]{.folder-year}](https://ggp-cz.fss.muni.cz/zajimave-vysledky#ANCHOR2){.folder}
+
+[Leaflet 3 title [2026]{.folder-year}](https://ggp-cz.fss.muni.cz/zajimave-vysledky#ANCHOR3){.folder}
+
+[Leaflet 4 title [2026]{.folder-year}](https://ggp-cz.fss.muni.cz/zajimave-vysledky#ANCHOR4){.folder}
+
+[Leaflet 5 title [2026]{.folder-year}](https://ggp-cz.fss.muni.cz/zajimave-vysledky#ANCHOR5){.folder}
+:::
 ## Conference presentations
 
 **2026** · ECSR Annual Conference (Dublin), European Population Conference (Bologna), RC28 Summer Meeting (New York)
