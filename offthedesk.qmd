@@ -277,10 +277,10 @@ body.quarto-dark .door-screen .floor{fill:#7A5E45}body.quarto-dark .door-screen 
 <rect x="118" y="22" width="14" height="6" fill="#5A3822"/>
 <rect x="118" y="30" width="14" height="6" fill="#5A3822"/>
 <rect x="118" y="38" width="14" height="6" fill="#5A3822"/>
-<g class="book allstar"><title>★ Čaroděj Zeměmoří — Ursula K. Le Guin</title>
+<a href="https://www.goodreads.com/book/show/13642.A_Wizard_of_Earthsea" target="_blank" rel="noopener"><g class="book allstar" style="cursor:pointer"><title>★ Čaroděj Zeměmoří — Ursula K. Le Guin</title>
 <rect x="119" y="15" width="2" height="5" fill="#2A5C8A"/>
 <rect x="119" y="16" width="2" height="1" fill="#E0A82E"/>
-</g>
+</g></a>
 <g class="book placeholder"><title>★ more classics soon</title>
 <rect x="122" y="16" width="2" height="4" fill="#6E5638"/>
 <rect x="122" y="17" width="2" height="1" fill="#E0A82E"/>
@@ -298,10 +298,10 @@ body.quarto-dark .door-screen .floor{fill:#7A5E45}body.quarto-dark .door-screen 
 <rect x="131" y="16" width="2" height="1" fill="#E0A82E"/>
 </g>
 <rect x="131" y="15" width="1" height="1" fill="#F4E3A1"/>
-<g class="book y2027"><title>2027 — Sto stupňů pod nulou — Art Davidson</title>
+<a href="https://www.absynt.cz/sto-stupnu-pod-nulou" target="_blank" rel="noopener"><g class="book y2027" style="cursor:pointer"><title>2027 — Sto stupňů pod nulou — Art Davidson</title>
 <rect x="119" y="23" width="2" height="5" fill="#E8EEF2"/>
 <rect x="119" y="24" width="2" height="1" fill="#5E8FB0"/>
-</g>
+</g></a>
 <text x="123" y="27.2" font-size="2.2" class="shelflab">2027</text>
 <rect x="118" y="8" width="5" height="4" fill="#333"/>
 <rect x="119" y="9" width="3" height="2" fill="#1F9A78"/>
