@@ -1,0 +1,354 @@
+---
+pagetitle: "Off the desk"
+title-block-style: none
+---
+
+```{=html}
+<style>
+
+.room svg{display:block;width:100%;height:auto}
+.room .stars,.room .glow{display:none}
+body.quarto-dark .room .stars,body.quarto-dark .room .glow{display:inline}
+body.quarto-dark .room .clouds{display:none}
+body.quarto-dark .room .wall{fill:#3B3F58}body.quarto-dark .room .wall2{fill:#343850}
+body.quarto-dark .room .glass{fill:#1B2040}body.quarto-dark .room .mooncut{fill:#1B2040}
+body.quarto-dark .room .mtn{fill:#2C3444}body.quarto-dark .room .mtn2{fill:#252B38}
+body.quarto-dark .room .floor{fill:#7A5E45}body.quarto-dark .room .bulb{fill:#FFF3B0}
+.room .book,.room .pin,.room .dog,.room .turntable,.room .sister{transition:transform .12s steps(2)}
+.room .book:hover,.room .sister:hover,.room .turntable:hover{transform:translateY(-1px)}
+.room .pin:hover{transform:scale(1.6);transform-origin:center;transform-box:fill-box}
+.room .turntable:hover .label{animation:spin .6s steps(4) infinite;transform-box:fill-box;transform-origin:center}
+@keyframes spin{to{transform:rotate(360deg)}}
+.room .steam{animation:steam 2s steps(2) infinite}@keyframes steam{50%{opacity:.3}}
+.room .shelflab{fill:#F4E3A1;font-family:"Press Start 2P",monospace}
+.room .bubble{font-family:"Press Start 2P",monospace}
+
+.door-screen{cursor:pointer}
+.door-screen svg{display:block;width:100%;height:auto}
+.door-screen .insidelight{opacity:0}
+.door-screen .signtxt{fill:#26215C;font-family:"Press Start 2P",monospace}
+.door-screen .leaf{transform-box:fill-box;transform-origin:left center}
+.door-screen.knock .leaf{animation:knock .18s steps(2) 2}
+@keyframes knock{50%{transform:translateX(.35px)}}
+.door-screen.open .leaf{transform:scaleX(.12);transition:transform .45s steps(4)}
+.door-screen.open .insidelight{opacity:1;transition:opacity .3s steps(2)}
+.door-hint{font-family:"Press Start 2P",monospace;font-size:.6rem;color:#8a8a8a;text-align:center;margin-top:.6rem}
+.room{display:none}
+.off-entered .door-screen,.off-entered .door-hint{display:none}
+.off-entered .room{display:block}
+body.quarto-dark .door-screen .wall{fill:#3B3F58}body.quarto-dark .door-screen .wall2{fill:#343850}
+body.quarto-dark .door-screen .floor{fill:#7A5E45}body.quarto-dark .door-screen .walllamp{fill:#FFF3B0}
+.room-foot{font-size:.88rem;color:#8a8a8a;margin-top:.6rem}
+
+</style>
+<div id="offdesk">
+<div class="door-screen" id="door" role="button" tabindex="0" aria-label="Knock to enter">
+<svg viewBox="0 0 1088 448" shape-rendering="crispEdges" role="img" aria-label="A closed door. Click to knock and enter.">
+<g transform="scale(8)"><rect x="0" y="0" width="136" height="37" fill="#C9C2DE" class="wall"/>
+<rect x="0" y="4" width="136" height="1" fill="#BDB5D6" class="wall2"/>
+<rect x="0" y="12" width="136" height="1" fill="#BDB5D6" class="wall2"/>
+<rect x="0" y="20" width="136" height="1" fill="#BDB5D6" class="wall2"/>
+<rect x="0" y="28" width="136" height="1" fill="#BDB5D6" class="wall2"/>
+<rect x="0" y="36" width="136" height="1" fill="#8F7AA8" class="base"/>
+<rect x="0" y="37" width="136" height="19" fill="#A8815E" class="floor"/>
+<rect x="0" y="41" width="136" height="1" fill="#9A7553" class="floor2"/>
+<rect x="0" y="48" width="136" height="1" fill="#9A7553" class="floor2"/>
+<rect x="57" y="5" width="22" height="32" fill="#5A3822"/>
+<rect x="58" y="6" width="20" height="31" fill="#2A1D14" class="inside"/>
+<rect x="59" y="7" width="18" height="30" fill="#F4D38A" class="insidelight"/>
+<g id="leaf" class="leaf">
+<rect x="58" y="6" width="20" height="31" fill="#9C6B44"/>
+<rect x="58" y="6" width="20" height="1" fill="#B07A50"/>
+<rect x="60" y="8" width="16" height="11" fill="#8B5A3C"/>
+<rect x="60" y="21" width="16" height="14" fill="#8B5A3C"/>
+<rect x="61" y="9" width="14" height="1" fill="#7A4E33"/>
+<rect x="61" y="22" width="14" height="1" fill="#7A4E33"/>
+<rect x="74" y="20" width="2" height="2" fill="#F4E3A1"/>
+<g class="sign">
+<rect x="61" y="11" width="14" height="5" fill="#F4EFE6"/>
+<rect x="61" y="11" width="14" height="1" fill="#E0D8C8"/>
+<text x="68" y="13.4" font-size="1.3" text-anchor="middle" class="signtxt">KNOCK</text><text x="68" y="15.5" font-size="1.3" text-anchor="middle" class="signtxt">TO ENTER</text></g>
+</g>
+<rect x="81" y="18" width="3" height="4" fill="#5A3822"/>
+<rect x="82" y="19" width="1" height="1" fill="#F4E3A1"/>
+<rect x="82" y="20" width="1" height="1" fill="#D85A30"/>
+<rect x="50" y="12" width="4" height="1" fill="#2C2C2C"/>
+<rect x="51" y="13" width="2" height="3" fill="#F4E3A1" class="walllamp"/>
+<rect x="60" y="38" width="16" height="3" fill="#6E8B5A"/>
+<rect x="61" y="39" width="14" height="1" fill="#5E7B4A"/>
+<rect x="86" y="32" width="4" height="5" fill="#D85A30"/>
+<rect x="87" y="27" width="1" height="5" fill="#2E8540"/>
+<rect x="88" y="29" width="2" height="1" fill="#3FA34D"/>
+<rect x="86" y="29" width="1" height="1" fill="#3FA34D"/></g></svg>
+</div>
+<p class="door-hint">knock to enter</p>
+<div class="room">
+<svg viewBox="0 0 1088 448" shape-rendering="crispEdges" role="img" aria-label="Pixel illustration of Veronika's room">
+<defs><radialGradient id="glow"><stop offset="0" stop-color="#FFE9A0" stop-opacity=".55"/><stop offset="1" stop-color="#FFE9A0" stop-opacity="0"/></radialGradient></defs>
+<g transform="scale(8)">
+<rect x="0" y="0" width="136" height="37" fill="#C9C2DE" class="wall"/>
+<rect x="0" y="4" width="136" height="1" fill="#BDB5D6" class="wall2"/>
+<rect x="0" y="12" width="136" height="1" fill="#BDB5D6" class="wall2"/>
+<rect x="0" y="20" width="136" height="1" fill="#BDB5D6" class="wall2"/>
+<rect x="0" y="28" width="136" height="1" fill="#BDB5D6" class="wall2"/>
+<rect x="0" y="36" width="136" height="1" fill="#8F7AA8" class="base"/>
+<rect x="0" y="37" width="136" height="19" fill="#A8815E" class="floor"/>
+<rect x="0" y="41" width="136" height="1" fill="#9A7553" class="floor2"/>
+<rect x="0" y="48" width="136" height="1" fill="#9A7553" class="floor2"/>
+<rect x="38" y="44" width="54" height="5" fill="#D9A273" class="rug"/>
+<rect x="38" y="44" width="54" height="1" fill="#C98E60" class="rug2"/>
+<rect x="38" y="48" width="54" height="1" fill="#C98E60" class="rug2"/>
+<rect x="4" y="3" width="15" height="11" fill="#F4E3A1"/>
+<rect x="5" y="4" width="13" height="9" fill="#85B7EB" class="glass"/>
+<g class="clouds">
+<rect x="6" y="6" width="4" height="1" fill="#FAFAF5"/>
+<rect x="12" y="9" width="4" height="1" fill="#FAFAF5"/>
+</g>
+<g class="stars">
+<rect x="6" y="5" width="1" height="1" fill="#F4E3A1"/>
+<rect x="9" y="10" width="1" height="1" fill="#F4E3A1"/>
+<rect x="13" y="5" width="1" height="1" fill="#F4E3A1"/>
+<rect x="16" y="11" width="1" height="1" fill="#F4E3A1"/>
+<rect x="7" y="8" width="1" height="1" fill="#F4E3A1"/>
+<rect x="14" y="8" width="2" height="2" fill="#F4E3A1"/>
+<rect x="15" y="8" width="1" height="1" fill="#1B2040" class="mooncut"/>
+</g>
+<rect x="11" y="3" width="1" height="11" fill="#F4E3A1"/>
+<rect x="4" y="8" width="15" height="1" fill="#F4E3A1"/>
+<rect x="3" y="14" width="17" height="1" fill="#F4E3A1"/>
+<rect x="4" y="24" width="1" height="9" fill="#E8E8E8"/>
+<rect x="6" y="24" width="1" height="9" fill="#E8E8E8"/>
+<rect x="8" y="24" width="1" height="9" fill="#E8E8E8"/>
+<rect x="10" y="24" width="1" height="9" fill="#E8E8E8"/>
+<rect x="12" y="24" width="1" height="9" fill="#E8E8E8"/>
+<rect x="14" y="24" width="1" height="9" fill="#E8E8E8"/>
+<rect x="16" y="24" width="1" height="9" fill="#E8E8E8"/>
+<rect x="4" y="24" width="14" height="1" fill="#D0D0D0"/>
+<rect x="4" y="32" width="14" height="1" fill="#BFBFBF"/>
+<g class="cat"><title>The cat, on the radiator as always</title>
+<rect x="6" y="21" width="7" height="3" fill="#FAFAF5"/>
+<rect x="12" y="19" width="3" height="3" fill="#FAFAF5"/>
+<rect x="12" y="18" width="1" height="1" fill="#FAFAF5"/>
+<rect x="14" y="18" width="1" height="1" fill="#FAFAF5"/>
+<rect x="13" y="20" width="1" height="1" fill="#5E6B78"/>
+<rect x="4" y="22" width="2" height="1" fill="#FAFAF5"/>
+<rect x="5" y="21" width="1" height="1" fill="#FAFAF5"/>
+</g>
+<rect x="23" y="26" width="13" height="11" fill="#B85A3A"/>
+<rect x="24" y="27" width="11" height="1" fill="#C86A48"/>
+<rect x="23" y="37" width="13" height="5" fill="#9C4A2F"/>
+<rect x="26" y="33" width="6" height="3" fill="#F4E3A1"/>
+<rect x="27" y="34" width="4" height="1" fill="#E0C880"/>
+<rect x="21" y="32" width="3" height="12" fill="#8A3E27"/>
+<rect x="35" y="32" width="3" height="12" fill="#8A3E27"/>
+<rect x="21" y="32" width="3" height="1" fill="#9C4A2F"/>
+<rect x="35" y="32" width="3" height="1" fill="#9C4A2F"/>
+<rect x="22" y="44" width="1" height="2" fill="#5A3822"/>
+<rect x="36" y="44" width="1" height="2" fill="#5A3822"/>
+<g class="tea"><title>Tea, always</title>
+<rect x="21" y="29" width="2" height="3" fill="#FAFAF5"/>
+<rect x="23" y="30" width="1" height="1" fill="#FAFAF5"/>
+<g class="steam">
+<rect x="21" y="27" width="1" height="1" fill="#E6E6E6"/>
+<rect x="22" y="26" width="1" height="1" fill="#E6E6E6"/>
+</g></g>
+<rect x="39" y="18" width="6" height="3" fill="#1F5F6B"/>
+<rect x="40" y="17" width="4" height="1" fill="#1F5F6B"/>
+<rect x="40" y="21" width="4" height="1" fill="#CFC6AE" class="bulb"/>
+<rect x="42" y="22" width="1" height="23" fill="#2C2C2C"/>
+<rect x="40" y="45" width="5" height="1" fill="#2C2C2C"/>
+<g class="dog" id="dog" style="cursor:pointer"><title>Click me: walk time?</title>
+<rect x="38" y="43" width="14" height="1" fill="#8E8E8E"/>
+<rect x="37" y="44" width="16" height="3" fill="#8E8E8E"/>
+<rect x="38" y="47" width="14" height="1" fill="#7A7A7A"/>
+<rect x="39" y="43" width="12" height="2" fill="#B0B0B0"/>
+<rect x="41" y="41" width="7" height="3" fill="#5E6B78"/>
+<rect x="42" y="40" width="5" height="1" fill="#6E7B88"/>
+<rect x="41" y="43" width="7" height="1" fill="#C8924B"/>
+<rect x="40" y="40" width="1" height="2" fill="#5E6B78"/>
+<rect x="39" y="39" width="1" height="1" fill="#5E6B78"/>
+<rect x="47" y="39" width="4" height="3" fill="#C8924B"/>
+<rect x="47" y="38" width="1" height="1" fill="#C8924B"/>
+<rect x="50" y="38" width="1" height="1" fill="#C8924B"/>
+<rect x="48" y="40" width="1" height="1" fill="#2C2C2C"/>
+<rect x="50" y="41" width="1" height="1" fill="#2C2C2C"/>
+<rect x="48" y="42" width="3" height="1" fill="#C8924B"/>
+</g>
+<ellipse class="glow" cx="44" cy="44" rx="10" ry="3.5" fill="url(#glow)" style="pointer-events:none"/>
+<rect x="55" y="4" width="30" height="17" fill="#7A4E28"/>
+<rect x="56" y="5" width="28" height="15" fill="#F4EFE6"/>
+<rect x="58" y="7" width="7" height="4" fill="#9FE1CB"/>
+<rect x="59" y="11" width="4" height="3" fill="#9FE1CB"/>
+<rect x="61" y="14" width="3" height="4" fill="#9FE1CB"/>
+<rect x="67" y="6" width="6" height="3" fill="#9FE1CB"/>
+<rect x="67" y="9" width="5" height="6" fill="#9FE1CB"/>
+<rect x="74" y="6" width="8" height="5" fill="#9FE1CB"/>
+<rect x="76" y="11" width="4" height="3" fill="#9FE1CB"/>
+<rect x="81" y="15" width="2" height="2" fill="#9FE1CB"/>
+<g class="pins">
+<a href="photography.html"><g class="pin"><title>Berlin</title>
+<rect x="69" y="7" width="1" height="1" fill="#D85A30"/>
+</g></a>
+<a href="photography.html"><g class="pin"><title>Brno</title>
+<rect x="70" y="9" width="1" height="1" fill="#D85A30"/>
+</g></a>
+<a href="photography.html"><g class="pin"><title>Bologna</title>
+<rect x="68" y="10" width="1" height="1" fill="#D85A30"/>
+</g></a>
+<a href="photography.html"><g class="pin"><title>Dublin</title>
+<rect x="66" y="7" width="1" height="1" fill="#D85A30"/>
+</g></a>
+<a href="photography.html"><g class="pin"><title>Turku</title>
+<rect x="71" y="6" width="1" height="1" fill="#D85A30"/>
+</g></a>
+<a href="photography.html"><g class="pin"><title>Gwangju</title>
+<rect x="79" y="9" width="1" height="1" fill="#D85A30"/>
+</g></a>
+<a href="photography.html"><g class="pin"><title>New York</title>
+<rect x="61" y="9" width="1" height="1" fill="#D85A30"/>
+</g></a>
+</g>
+<rect x="55" y="33" width="30" height="1" fill="#74492F"/>
+<rect x="55" y="34" width="30" height="11" fill="#8B5A3C"/>
+<rect x="56" y="35" width="28" height="1" fill="#9A6748"/>
+<rect x="56" y="45" width="2" height="1" fill="#5A3822"/>
+<rect x="82" y="45" width="2" height="1" fill="#5A3822"/>
+<a href="#" aria-label="Spotify"><g class="turntable"><title>My music (Spotify)</title>
+<rect x="57" y="30" width="11" height="3" fill="#3B3F58"/>
+<rect x="58" y="30" width="6" height="2" fill="#1A1A1A"/>
+<g class="label"><rect x="60" y="30" width="2" height="1" fill="#D85A30"/></g>
+<rect x="65" y="31" width="2" height="1" fill="#A89F88"/>
+</g></a>
+<g class="projector"><title>Projector</title>
+<rect x="70" y="30" width="7" height="3" fill="#5E6B78"/>
+<rect x="71" y="28" width="2" height="2" fill="#444"/>
+<rect x="74" y="28" width="2" height="2" fill="#444"/>
+<rect x="77" y="31" width="1" height="1" fill="#F4E3A1"/>
+</g>
+<ellipse class="glow" cx="81" cy="33.5" rx="4" ry="1" fill="url(#glow)"/>
+<rect x="79" y="28" width="5" height="2" fill="#1F5F6B"/>
+<rect x="80" y="27" width="3" height="1" fill="#1F5F6B"/>
+<rect x="80" y="30" width="3" height="1" fill="#CFC6AE" class="bulb"/>
+<rect x="84" y="29" width="1" height="4" fill="#2C2C2C"/>
+<rect x="82" y="28" width="2" height="1" fill="#2C2C2C"/>
+<rect x="82" y="32" width="4" height="1" fill="#2C2C2C"/>
+<rect x="88" y="40" width="5" height="5" fill="#D85A30"/>
+<rect x="88" y="40" width="5" height="1" fill="#C04E28"/>
+<rect x="90" y="32" width="1" height="8" fill="#2E8540"/>
+<rect x="89" y="34" width="1" height="1" fill="#3FA34D"/>
+<rect x="91" y="33" width="2" height="1" fill="#3FA34D"/>
+<rect x="88" y="36" width="2" height="1" fill="#3FA34D"/>
+<rect x="91" y="37" width="2" height="1" fill="#2E8540"/>
+<rect x="96" y="3" width="15" height="11" fill="#F4E3A1"/>
+<rect x="97" y="4" width="13" height="9" fill="#85B7EB" class="glass"/>
+<rect x="105" y="5" width="1" height="1" fill="#4A5563" class="mtn2"/>
+<rect x="104" y="6" width="3" height="1" fill="#4A5563" class="mtn2"/>
+<rect x="103" y="7" width="5" height="1" fill="#4A5563" class="mtn2"/>
+<rect x="102" y="8" width="7" height="1" fill="#4A5563" class="mtn2"/>
+<rect x="101" y="9" width="9" height="1" fill="#4A5563" class="mtn2"/>
+<rect x="100" y="7" width="2" height="1" fill="#5E6B78" class="mtn"/>
+<rect x="99" y="8" width="4" height="1" fill="#5E6B78" class="mtn"/>
+<rect x="98" y="9" width="6" height="1" fill="#5E6B78" class="mtn"/>
+<rect x="97" y="10" width="13" height="3" fill="#5E6B78" class="mtn"/>
+<rect x="97" y="12" width="13" height="1" fill="#4E7A52" class="hill"/>
+<rect x="105" y="5" width="1" height="1" fill="#FAFAF5"/>
+<rect x="104" y="6" width="3" height="1" fill="#FAFAF5"/>
+<rect x="100" y="7" width="2" height="1" fill="#FAFAF5"/>
+<g class="stars">
+<rect x="98" y="5" width="1" height="1" fill="#F4E3A1"/>
+<rect x="102" y="4" width="1" height="1" fill="#F4E3A1"/>
+<rect x="108" y="5" width="1" height="1" fill="#F4E3A1"/>
+</g>
+<rect x="103" y="3" width="1" height="11" fill="#F4E3A1"/>
+<rect x="96" y="8" width="15" height="1" fill="#F4E3A1"/>
+<rect x="95" y="14" width="17" height="1" fill="#F4E3A1"/>
+<g class="boots"><title>Ready for the mountains</title>
+<rect x="98" y="40" width="3" height="4" fill="#6B4A2B"/>
+<rect x="98" y="44" width="5" height="1" fill="#3B2A1A"/>
+<rect x="103" y="40" width="3" height="4" fill="#6B4A2B"/>
+<rect x="103" y="44" width="5" height="1" fill="#3B2A1A"/>
+<rect x="98" y="41" width="3" height="1" fill="#D85A30"/>
+<rect x="103" y="41" width="3" height="1" fill="#D85A30"/>
+<rect x="109" y="27" width="1" height="18" fill="#8A6A3A"/>
+<rect x="109" y="27" width="1" height="1" fill="#2C2C2C"/>
+</g>
+<rect x="117" y="12" width="16" height="34" fill="#74492F"/>
+<rect x="117" y="12" width="16" height="1" fill="#8B5A3C"/>
+<rect x="118" y="14" width="14" height="6" fill="#5A3822"/>
+<rect x="118" y="22" width="14" height="6" fill="#5A3822"/>
+<rect x="118" y="30" width="14" height="6" fill="#5A3822"/>
+<rect x="118" y="38" width="14" height="6" fill="#5A3822"/>
+<g class="book allstar"><title>★ Čaroděj Zeměmoří — Ursula K. Le Guin</title>
+<rect x="119" y="15" width="2" height="5" fill="#2A5C8A"/>
+<rect x="119" y="16" width="2" height="1" fill="#E0A82E"/>
+</g>
+<g class="book placeholder"><title>★ more classics soon</title>
+<rect x="122" y="16" width="2" height="4" fill="#6E5638"/>
+<rect x="122" y="17" width="2" height="1" fill="#E0A82E"/>
+</g>
+<g class="book placeholder"><title>★ more classics soon</title>
+<rect x="125" y="15" width="2" height="5" fill="#6E5638"/>
+<rect x="125" y="16" width="2" height="1" fill="#E0A82E"/>
+</g>
+<g class="book placeholder"><title>★ more classics soon</title>
+<rect x="128" y="16" width="2" height="4" fill="#6E5638"/>
+<rect x="128" y="17" width="2" height="1" fill="#E0A82E"/>
+</g>
+<g class="book placeholder"><title>★ more classics soon</title>
+<rect x="131" y="15" width="2" height="5" fill="#6E5638"/>
+<rect x="131" y="16" width="2" height="1" fill="#E0A82E"/>
+</g>
+<rect x="131" y="15" width="1" height="1" fill="#F4E3A1"/>
+<g class="book y2027"><title>2027 — Sto stupňů pod nulou — Art Davidson</title>
+<rect x="119" y="23" width="2" height="5" fill="#E8EEF2"/>
+<rect x="119" y="24" width="2" height="1" fill="#5E8FB0"/>
+</g>
+<text x="123" y="27.2" font-size="2.2" class="shelflab">2027</text>
+<rect x="118" y="8" width="5" height="4" fill="#333"/>
+<rect x="119" y="9" width="3" height="2" fill="#1F9A78"/>
+<rect x="119" y="7" width="2" height="1" fill="#333"/>
+<g class="sister">
+<rect x="125" y="6" width="7" height="6" fill="#C98A4B"/>
+<rect x="126" y="7" width="5" height="4" fill="#B5D4F4"/>
+<rect x="126" y="9" width="2" height="2" fill="#7D8A96"/>
+<rect x="128" y="8" width="3" height="3" fill="#5E6B78"/>
+<rect x="127" y="9" width="1" height="2" fill="#1F5F6B"/>
+<rect x="127" y="8" width="1" height="1" fill="#5A3A28"/>
+<rect x="129" y="9" width="1" height="2" fill="#D85A30"/>
+<rect x="129" y="8" width="1" height="1" fill="#3A2A20"/>
+</g>
+<g id="bubble" class="bubble" style="display:none"><rect x="47" y="30" width="26" height="6" fill="#FAFAF5" stroke="#26215C" stroke-width=".3"/><rect x="48" y="36" width="2" height="2" fill="#FAFAF5"/><text id="bubbletext" x="60" y="34" font-size="2" fill="#26215C" text-anchor="middle"></text></g>
+</g></svg>
+<p class="room-foot">Click the dog, hover over the books, play a record, or pick a place on the map. <a href="photography.html">All photos</a></p>
+</div>
+</div>
+<script>
+(function(){
+ var opts=['Short walk','Long walk','Sniffing walk','Park + ball'];
+ var dog=document.getElementById('dog'),b=document.getElementById('bubble'),t=document.getElementById('bubbletext');
+ if(!dog)return;
+ dog.addEventListener('click',function(){
+   var last=null;try{last=localStorage.getItem('walk')}catch(e){}
+   var pick;
+   if(last==='Long walk'&&Math.random()<.6){pick='Long yesterday, short today'}
+   else{pick=opts[Math.floor(Math.random()*opts.length)]}
+   try{localStorage.setItem('walk',pick.indexOf('Long yesterday')===0?'Short walk':pick)}catch(e){}
+   t.textContent=pick;b.style.display='inline';clearTimeout(window._bt);window._bt=setTimeout(function(){b.style.display='none'},3500);
+ });
+})();
+</script>
+<script>
+(function(){
+ var wrap=document.getElementById('offdesk'),d=document.getElementById('door');
+ if(!wrap||!d)return;
+ function enter(){
+   if(d.classList.contains('knock'))return;
+   d.classList.add('knock');
+   setTimeout(function(){d.classList.add('open')},420);
+   setTimeout(function(){wrap.classList.add('off-entered')},1050);
+ }
+ d.addEventListener('click',enter);
+ d.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();enter()}});
+})();
+</script>
+```
