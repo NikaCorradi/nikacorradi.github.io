@@ -16,8 +16,8 @@ website:
         text: Research
       - href: teaching.qmd
         text: Teaching
-      - href: photography.qmd
-        text: Places
+      - href: offthedesk.qmd
+        text: Off the desk
     right:
       - text: '<i class="ai ai-orcid"></i>'
         href: "https://orcid.org/0009-0009-1218-7961"
