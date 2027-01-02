@@ -365,11 +365,11 @@ body.quarto-dark .door-screen .floor{fill:#7A5E45}body.quarto-dark .door-screen 
    if(body.classList.contains('run'))return;
    var last=null;try{last=localStorage.getItem('walk')}catch(e){}
    var pick;
-   if(last==='Long walk'&&Math.random()<.6){pick=['Long yesterday, short today','15 min']}
+   if(last==='Long walk'&&Math.random()<.6){pick=['Yesterday was long','Short one · 15 min']}
    else{pick=walks[Math.floor(Math.random()*walks.length)]}
-   try{localStorage.setItem('walk',pick[0].indexOf('Long yesterday')===0?'Short walk':pick[0])}catch(e){}
+   try{localStorage.setItem('walk',pick[0]==='Yesterday was long'?'Short walk':pick[0])}catch(e){}
    b.style.display='none';body.classList.add('run');
-   setTimeout(function(){body.classList.remove('run');body.classList.add('hop');t.textContent=pick[0];tm.textContent='Break: '+pick[1];show(b,5000,'_bt')},2400);
+   setTimeout(function(){body.classList.remove('run');body.classList.add('hop');t.textContent=pick[0];tm.textContent=pick[1].indexOf('·')>=0?pick[1]:'Break: '+pick[1];show(b,5000,'_bt')},2400);
    setTimeout(function(){body.classList.remove('hop')},3100);
  });
  if(cat)cat.addEventListener('click',function(){
