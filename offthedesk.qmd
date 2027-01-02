@@ -52,6 +52,16 @@ body.quarto-dark .door-screen .wall{fill:#3B3F58}body.quarto-dark .door-screen .
 body.quarto-dark .door-screen .floor{fill:#7A5E45}body.quarto-dark .door-screen .walllamp{fill:#FFF3B0}
 .room-foot{font-size:.88rem;color:#8a8a8a;margin-top:.6rem}
 
+
+/* Mobile: wide scene you can swipe through instead of a tiny strip */
+.swipe-hint{display:none;font-family:"Press Start 2P",monospace;font-size:.55rem;color:#8a8a8a;text-align:center;margin-top:.5rem}
+
+@media (max-width: 700px){
+  .door-screen,.room-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+  .door-screen::-webkit-scrollbar,.room-scroll::-webkit-scrollbar{display:none}
+  .door-screen svg,.room-scroll svg{width:860px;max-width:none}
+  .swipe-hint{display:block}
+}
 </style>
 <div id="offdesk">
 <div class="door-screen" id="door" role="button" tabindex="0" aria-label="Knock to enter">
@@ -96,7 +106,7 @@ body.quarto-dark .door-screen .floor{fill:#7A5E45}body.quarto-dark .door-screen 
 </div>
 <p class="door-hint">knock to enter</p>
 <div class="room">
-<svg viewBox="0 0 1088 512" shape-rendering="crispEdges" role="img" aria-label="Pixel illustration of Veronika's room">
+<div class="room-scroll" id="roomscroll"><svg viewBox="0 0 1088 512" shape-rendering="crispEdges" role="img" aria-label="Pixel illustration of Veronika's room">
 <defs><radialGradient id="glow"><stop offset="0" stop-color="#FFE9A0" stop-opacity=".55"/><stop offset="1" stop-color="#FFE9A0" stop-opacity="0"/></radialGradient></defs>
 <g transform="scale(8)">
 <rect x="0" y="0" width="136" height="37" fill="#C9C2DE" class="wall"/>
@@ -277,7 +287,7 @@ body.quarto-dark .door-screen .floor{fill:#7A5E45}body.quarto-dark .door-screen 
 <rect x="118" y="22" width="14" height="6" fill="#5A3822"/>
 <rect x="118" y="30" width="14" height="6" fill="#5A3822"/>
 <rect x="118" y="38" width="14" height="6" fill="#5A3822"/>
-<a href="https://www.goodreads.com/book/show/13642.A_Wizard_of_Earthsea" target="_blank" rel="noopener"><g class="book allstar" style="cursor:pointer"><title>★ Čaroděj Zeměmoří — Ursula K. Le Guin</title>
+<a href="https://www.databazeknih.cz/autori/ursula-k-le-guin-540" target="_blank" rel="noopener"><g class="book allstar" style="cursor:pointer"><title>★ Čaroděj Zeměmoří — Ursula K. Le Guin</title>
 <rect x="119" y="15" width="2" height="5" fill="#2A5C8A"/>
 <rect x="119" y="16" width="2" height="1" fill="#E0A82E"/>
 </g></a>
@@ -340,7 +350,8 @@ body.quarto-dark .door-screen .floor{fill:#7A5E45}body.quarto-dark .door-screen 
 </g>
 <g id="bubble" class="bubble" style="display:none"><rect x="26" y="22" width="40" height="8" fill="#FAFAF5" stroke="#26215C" stroke-width=".3"/><rect x="45" y="30" width="2" height="2" fill="#FAFAF5"/><rect x="46" y="32" width="1" height="2" fill="#FAFAF5"/><text id="bubbletext" x="46" y="25.6" font-size="2" fill="#26215C" text-anchor="middle"></text><text id="bubbletime" x="46" y="28.6" font-size="1.7" fill="#9C4A2F" text-anchor="middle"></text></g>
 <g id="catbubble" class="bubble" style="display:none"><rect x="11" y="13" width="19" height="5" fill="#FAFAF5" stroke="#26215C" stroke-width=".3"/><rect x="14" y="18" width="2" height="1" fill="#FAFAF5"/><text x="20.5" y="16.3" font-size="1.6" fill="#26215C" text-anchor="middle">purr purr</text></g>
-</g></svg>
+</g></svg></div>
+<p class="swipe-hint">← swipe to look around →</p>
 <p class="room-foot">Click the dog or the cat, hover over the books, play a record, or pick a place on the map. <a href="photography.html">All photos</a></p>
 </div>
 </div>
@@ -379,6 +390,14 @@ body.quarto-dark .door-screen .floor{fill:#7A5E45}body.quarto-dark .door-screen 
  }
  d.addEventListener('click',enter);
  d.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();enter()}});
+})();
+</script>
+<script>
+(function(){
+ function center(el){ if(el && el.scrollWidth>el.clientWidth){ el.scrollLeft=(el.scrollWidth-el.clientWidth)/2; } }
+ center(document.getElementById('door'));
+ var d=document.getElementById('door');
+ if(d) d.addEventListener('click',function(){ setTimeout(function(){ var r=document.getElementById('roomscroll'); if(r && r.scrollWidth>r.clientWidth){ r.scrollLeft=0; } },1100); });
 })();
 </script>
 ```
