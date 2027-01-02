@@ -1,5 +1,5 @@
 ---
-title: "Places"
+title: "All photos"
 lightbox: true
 ---
 
