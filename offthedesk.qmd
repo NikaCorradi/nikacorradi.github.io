@@ -7,7 +7,7 @@ title-block-style: none
 <style>
 
 .room svg{display:block;width:100%;height:auto}
-.room .stars,.room .glow{display:none}
+.room .stars,.room .glow{display:none}.room .tglow{opacity:.55}body.quarto-dark .room .tglow{opacity:1}
 body.quarto-dark .room .stars,body.quarto-dark .room .glow{display:inline}
 body.quarto-dark .room .clouds{display:none}
 body.quarto-dark .room .wall{fill:#3B3F58}body.quarto-dark .room .wall2{fill:#343850}
@@ -16,12 +16,21 @@ body.quarto-dark .room .mtn{fill:#2C3444}body.quarto-dark .room .mtn2{fill:#252B
 body.quarto-dark .room .floor{fill:#7A5E45}body.quarto-dark .room .bulb{fill:#FFF3B0}
 .room .book,.room .pin,.room .dog,.room .turntable,.room .sister{transition:transform .12s steps(2)}
 .room .book:hover,.room .sister:hover,.room .turntable:hover{transform:translateY(-1px)}
-.room .pin:hover{transform:scale(1.6);transform-origin:center;transform-box:fill-box}
+.room .pin{transform-box:fill-box;transform-origin:center}.room .pin:hover{transform:scale(1.8)}
 .room .turntable:hover .label{animation:spin .6s steps(4) infinite;transform-box:fill-box;transform-origin:center}
 @keyframes spin{to{transform:rotate(360deg)}}
 .room .steam{animation:steam 2s steps(2) infinite}@keyframes steam{50%{opacity:.3}}
 .room .shelflab{fill:#F4E3A1;font-family:"Press Start 2P",monospace}
 .room .bubble{font-family:"Press Start 2P",monospace}
+.room .cat{transform-box:fill-box;transform-origin:center bottom}
+.room .cat.shake{animation:shake .12s steps(2) 4}
+@keyframes shake{0%{transform:translateX(-.4px)}50%{transform:translateX(.4px)}}
+.room .tail{animation:wag .5s steps(2) infinite;transform-box:fill-box;transform-origin:right bottom}
+@keyframes wag{50%{transform:translateX(-.5px)}}
+.room .dogbody.run{animation:run 2.4s steps(24) 1}
+@keyframes run{0%{transform:translateX(0)}45%{transform:translateX(70px)}55%{transform:translateX(70px)}100%{transform:translateX(0)}}
+.room .dogbody.hop{animation:hop .3s steps(2) 2}
+@keyframes hop{50%{transform:translateY(-1px)}}
 
 .door-screen{cursor:pointer}
 .door-screen svg{display:block;width:100%;height:auto}
@@ -43,16 +52,17 @@ body.quarto-dark .door-screen .floor{fill:#7A5E45}body.quarto-dark .door-screen 
 </style>
 <div id="offdesk">
 <div class="door-screen" id="door" role="button" tabindex="0" aria-label="Knock to enter">
-<svg viewBox="0 0 1088 448" shape-rendering="crispEdges" role="img" aria-label="A closed door. Click to knock and enter.">
+<svg viewBox="0 0 1088 512" shape-rendering="crispEdges" role="img" aria-label="A closed door. Click to knock and enter.">
 <g transform="scale(8)"><rect x="0" y="0" width="136" height="37" fill="#C9C2DE" class="wall"/>
 <rect x="0" y="4" width="136" height="1" fill="#BDB5D6" class="wall2"/>
 <rect x="0" y="12" width="136" height="1" fill="#BDB5D6" class="wall2"/>
 <rect x="0" y="20" width="136" height="1" fill="#BDB5D6" class="wall2"/>
 <rect x="0" y="28" width="136" height="1" fill="#BDB5D6" class="wall2"/>
 <rect x="0" y="36" width="136" height="1" fill="#8F7AA8" class="base"/>
-<rect x="0" y="37" width="136" height="19" fill="#A8815E" class="floor"/>
+<rect x="0" y="37" width="136" height="27" fill="#A8815E" class="floor"/>
 <rect x="0" y="41" width="136" height="1" fill="#9A7553" class="floor2"/>
 <rect x="0" y="48" width="136" height="1" fill="#9A7553" class="floor2"/>
+<rect x="0" y="56" width="136" height="1" fill="#9A7553" class="floor2"/>
 <rect x="57" y="5" width="22" height="32" fill="#5A3822"/>
 <rect x="58" y="6" width="20" height="31" fill="#2A1D14" class="inside"/>
 <rect x="59" y="7" width="18" height="30" fill="#F4D38A" class="insidelight"/>
@@ -83,7 +93,7 @@ body.quarto-dark .door-screen .floor{fill:#7A5E45}body.quarto-dark .door-screen 
 </div>
 <p class="door-hint">knock to enter</p>
 <div class="room">
-<svg viewBox="0 0 1088 448" shape-rendering="crispEdges" role="img" aria-label="Pixel illustration of Veronika's room">
+<svg viewBox="0 0 1088 512" shape-rendering="crispEdges" role="img" aria-label="Pixel illustration of Veronika's room">
 <defs><radialGradient id="glow"><stop offset="0" stop-color="#FFE9A0" stop-opacity=".55"/><stop offset="1" stop-color="#FFE9A0" stop-opacity="0"/></radialGradient></defs>
 <g transform="scale(8)">
 <rect x="0" y="0" width="136" height="37" fill="#C9C2DE" class="wall"/>
@@ -92,9 +102,10 @@ body.quarto-dark .door-screen .floor{fill:#7A5E45}body.quarto-dark .door-screen 
 <rect x="0" y="20" width="136" height="1" fill="#BDB5D6" class="wall2"/>
 <rect x="0" y="28" width="136" height="1" fill="#BDB5D6" class="wall2"/>
 <rect x="0" y="36" width="136" height="1" fill="#8F7AA8" class="base"/>
-<rect x="0" y="37" width="136" height="19" fill="#A8815E" class="floor"/>
+<rect x="0" y="37" width="136" height="27" fill="#A8815E" class="floor"/>
 <rect x="0" y="41" width="136" height="1" fill="#9A7553" class="floor2"/>
 <rect x="0" y="48" width="136" height="1" fill="#9A7553" class="floor2"/>
+<rect x="0" y="56" width="136" height="1" fill="#9A7553" class="floor2"/>
 <rect x="38" y="44" width="54" height="5" fill="#D9A273" class="rug"/>
 <rect x="38" y="44" width="54" height="1" fill="#C98E60" class="rug2"/>
 <rect x="38" y="48" width="54" height="1" fill="#C98E60" class="rug2"/>
@@ -125,7 +136,7 @@ body.quarto-dark .door-screen .floor{fill:#7A5E45}body.quarto-dark .door-screen 
 <rect x="16" y="24" width="1" height="9" fill="#E8E8E8"/>
 <rect x="4" y="24" width="14" height="1" fill="#D0D0D0"/>
 <rect x="4" y="32" width="14" height="1" fill="#BFBFBF"/>
-<g class="cat"><title>The cat, on the radiator as always</title>
+<g class="cat" id="cat" style="cursor:pointer"><title>Pet the cat</title>
 <rect x="6" y="21" width="7" height="3" fill="#FAFAF5"/>
 <rect x="12" y="19" width="3" height="3" fill="#FAFAF5"/>
 <rect x="12" y="18" width="1" height="1" fill="#FAFAF5"/>
@@ -157,22 +168,26 @@ body.quarto-dark .door-screen .floor{fill:#7A5E45}body.quarto-dark .door-screen 
 <rect x="40" y="21" width="4" height="1" fill="#CFC6AE" class="bulb"/>
 <rect x="42" y="22" width="1" height="23" fill="#2C2C2C"/>
 <rect x="40" y="45" width="5" height="1" fill="#2C2C2C"/>
-<g class="dog" id="dog" style="cursor:pointer"><title>Click me: walk time?</title>
+<g class="dog" id="dog" style="cursor:pointer"><title>Walk time? Click me</title>
 <rect x="38" y="43" width="14" height="1" fill="#8E8E8E"/>
 <rect x="37" y="44" width="16" height="3" fill="#8E8E8E"/>
 <rect x="38" y="47" width="14" height="1" fill="#7A7A7A"/>
 <rect x="39" y="43" width="12" height="2" fill="#B0B0B0"/>
+<g id="dogbody" class="dogbody">
 <rect x="41" y="41" width="7" height="3" fill="#5E6B78"/>
 <rect x="42" y="40" width="5" height="1" fill="#6E7B88"/>
 <rect x="41" y="43" width="7" height="1" fill="#C8924B"/>
+<g class="tail">
 <rect x="40" y="40" width="1" height="2" fill="#5E6B78"/>
 <rect x="39" y="39" width="1" height="1" fill="#5E6B78"/>
+</g>
 <rect x="47" y="39" width="4" height="3" fill="#C8924B"/>
 <rect x="47" y="38" width="1" height="1" fill="#C8924B"/>
 <rect x="50" y="38" width="1" height="1" fill="#C8924B"/>
 <rect x="48" y="40" width="1" height="1" fill="#2C2C2C"/>
 <rect x="50" y="41" width="1" height="1" fill="#2C2C2C"/>
 <rect x="48" y="42" width="3" height="1" fill="#C8924B"/>
+</g>
 </g>
 <ellipse class="glow" cx="44" cy="44" rx="10" ry="3.5" fill="url(#glow)" style="pointer-events:none"/>
 <rect x="55" y="4" width="30" height="17" fill="#7A4E28"/>
@@ -214,10 +229,12 @@ body.quarto-dark .door-screen .floor{fill:#7A5E45}body.quarto-dark .door-screen 
 <rect x="56" y="45" width="2" height="1" fill="#5A3822"/>
 <rect x="82" y="45" width="2" height="1" fill="#5A3822"/>
 <a href="#" aria-label="Spotify"><g class="turntable"><title>My music (Spotify)</title>
-<rect x="57" y="30" width="11" height="3" fill="#3B3F58"/>
+<rect x="57" y="30" width="11" height="3" fill="#CFC6AE"/>
+<rect x="57" y="32" width="11" height="1" fill="#A89F88"/>
 <rect x="58" y="30" width="6" height="2" fill="#1A1A1A"/>
 <g class="label"><rect x="60" y="30" width="2" height="1" fill="#D85A30"/></g>
-<rect x="65" y="31" width="2" height="1" fill="#A89F88"/>
+<rect x="65" y="30" width="2" height="1" fill="#5E6B78"/>
+<rect x="66" y="31" width="1" height="1" fill="#5E6B78"/>
 </g></a>
 <g class="projector"><title>Projector</title>
 <rect x="70" y="30" width="7" height="3" fill="#5E6B78"/>
@@ -225,7 +242,7 @@ body.quarto-dark .door-screen .floor{fill:#7A5E45}body.quarto-dark .door-screen 
 <rect x="74" y="28" width="2" height="2" fill="#444"/>
 <rect x="77" y="31" width="1" height="1" fill="#F4E3A1"/>
 </g>
-<ellipse class="glow" cx="81" cy="33.5" rx="4" ry="1" fill="url(#glow)"/>
+<ellipse class="tglow" cx="80" cy="33.6" rx="7" ry="1.6" fill="url(#glow)" style="pointer-events:none"/>
 <rect x="79" y="28" width="5" height="2" fill="#1F5F6B"/>
 <rect x="80" y="27" width="3" height="1" fill="#1F5F6B"/>
 <rect x="80" y="30" width="3" height="1" fill="#CFC6AE" class="bulb"/>
@@ -317,23 +334,32 @@ body.quarto-dark .door-screen .floor{fill:#7A5E45}body.quarto-dark .door-screen 
 <rect x="129" y="9" width="1" height="2" fill="#D85A30"/>
 <rect x="129" y="8" width="1" height="1" fill="#3A2A20"/>
 </g>
-<g id="bubble" class="bubble" style="display:none"><rect x="47" y="30" width="26" height="6" fill="#FAFAF5" stroke="#26215C" stroke-width=".3"/><rect x="48" y="36" width="2" height="2" fill="#FAFAF5"/><text id="bubbletext" x="60" y="34" font-size="2" fill="#26215C" text-anchor="middle"></text></g>
+<g id="bubble" class="bubble" style="display:none"><rect x="26" y="22" width="40" height="8" fill="#FAFAF5" stroke="#26215C" stroke-width=".3"/><rect x="45" y="30" width="2" height="2" fill="#FAFAF5"/><rect x="46" y="32" width="1" height="2" fill="#FAFAF5"/><text id="bubbletext" x="46" y="25.6" font-size="2" fill="#26215C" text-anchor="middle"></text><text id="bubbletime" x="46" y="28.6" font-size="1.7" fill="#9C4A2F" text-anchor="middle"></text></g>
+<g id="catbubble" class="bubble" style="display:none"><rect x="11" y="13" width="19" height="5" fill="#FAFAF5" stroke="#26215C" stroke-width=".3"/><rect x="14" y="18" width="2" height="1" fill="#FAFAF5"/><text x="20.5" y="16.3" font-size="1.6" fill="#26215C" text-anchor="middle">purr purr</text></g>
 </g></svg>
-<p class="room-foot">Click the dog, hover over the books, play a record, or pick a place on the map. <a href="photography.html">All photos</a></p>
+<p class="room-foot">Click the dog or the cat, hover over the books, play a record, or pick a place on the map. <a href="photography.html">All photos</a></p>
 </div>
 </div>
 <script>
 (function(){
- var opts=['Short walk','Long walk','Sniffing walk','Park + ball'];
- var dog=document.getElementById('dog'),b=document.getElementById('bubble'),t=document.getElementById('bubbletext');
- if(!dog)return;
- dog.addEventListener('click',function(){
+ var walks=[['Short walk','10 min'],['Long walk','45 min'],['Sniffing walk','20 min'],['Park + ball','30 min']];
+ var dog=document.getElementById('dog'),body=document.getElementById('dogbody'),b=document.getElementById('bubble'),t=document.getElementById('bubbletext'),tm=document.getElementById('bubbletime');
+ var cat=document.getElementById('cat'),cb=document.getElementById('catbubble');
+ function show(el,ms,key){el.style.display='inline';clearTimeout(window[key]);window[key]=setTimeout(function(){el.style.display='none'},ms)}
+ if(dog)dog.addEventListener('click',function(){
+   if(body.classList.contains('run'))return;
    var last=null;try{last=localStorage.getItem('walk')}catch(e){}
    var pick;
-   if(last==='Long walk'&&Math.random()<.6){pick='Long yesterday, short today'}
-   else{pick=opts[Math.floor(Math.random()*opts.length)]}
-   try{localStorage.setItem('walk',pick.indexOf('Long yesterday')===0?'Short walk':pick)}catch(e){}
-   t.textContent=pick;b.style.display='inline';clearTimeout(window._bt);window._bt=setTimeout(function(){b.style.display='none'},3500);
+   if(last==='Long walk'&&Math.random()<.6){pick=['Long yesterday, short today','15 min']}
+   else{pick=walks[Math.floor(Math.random()*walks.length)]}
+   try{localStorage.setItem('walk',pick[0].indexOf('Long yesterday')===0?'Short walk':pick[0])}catch(e){}
+   b.style.display='none';body.classList.add('run');
+   setTimeout(function(){body.classList.remove('run');body.classList.add('hop');t.textContent=pick[0];tm.textContent='Break: '+pick[1];show(b,5000,'_bt')},2400);
+   setTimeout(function(){body.classList.remove('hop')},3100);
+ });
+ if(cat)cat.addEventListener('click',function(){
+   cat.classList.remove('shake');void cat.getBBox();cat.classList.add('shake');
+   show(cb,2500,'_ct');setTimeout(function(){cat.classList.remove('shake')},600);
  });
 })();
 </script>
