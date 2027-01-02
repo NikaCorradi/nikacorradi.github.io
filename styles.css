@@ -216,3 +216,8 @@ body.quarto-dark #quarto-content a.folder:hover, body.quarto-dark .folder-year {
   padding-left: calc(max(17px, (100% - 1200px) / 2) + 12.75px) !important;
   padding-right: calc(max(17px, (100% - 1200px) / 2) + 12.75px) !important;
 }
+
+/* Navbar: same size in light and dark mode */
+.navbar { padding-top: 8.5px !important; padding-bottom: 8.5px !important; }
+.navbar .navbar-brand { font-size: 1.375rem !important; }
+.navbar .nav-link { padding-top: 9.35px !important; padding-bottom: 9.35px !important; }
